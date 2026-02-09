@@ -10,6 +10,7 @@
 ## 🎯 工具下载【解压密码】
 
 ** 访问官网 ** ：https://sbbbb.cn/ 在0xShe工具里寻找Backup哨兵，点击进入后获取解压密码
+<img width="1325" height="1065" alt="image" src="https://github.com/user-attachments/assets/e4864b1f-b0c9-426d-8b94-596fa0700180" />
 
 ---
 
