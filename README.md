@@ -4,6 +4,8 @@
 
 **Backup哨兵（Backup-SB）** 是一款专为 Burp Suite 设计的自动化备份文件扫描插件。能够实时监控 HTTP 流量，智能去重，自动提取域名并进行智能化的备份文件探测。
 <img width="1659" height="832" alt="图片1" src="https://github.com/user-attachments/assets/8647e7a7-98ed-40d6-a79c-bcd2aa95d479" />
+<img width="1556" height="702" alt="2703bcb47b184461de5d1d654449f368" src="https://github.com/user-attachments/assets/e7a6e037-87d8-40d0-b4aa-7b3f38ef4ca4" />
+
 
 ---
 
